@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Praज्ञाtaa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="header-left">
+                <div class="logo-small">📚</div>
+                <h1 class="app-name">Pra<span class="hindi">ज्ञा</span>taa</h1>
+            </div>
+            <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <div class="student-section fade-in">
+            <div class="student-card">
+                <div class="student-info">
+                    <div class="avatar">👤</div>
+                    <div class="student-details">
+                        <h2 id="studentName">Student Name</h2>
+                        <p class="student-grade">Grade: <span id="studentGrade">-</span></p>
+                    </div>
+                </div>
+                <div class="student-stats">
+                    <div class="stat-item">
+                        <div class="stat-label">Level</div>
+                        <div class="stat-value" id="studentLevel">1</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Accuracy</div>
+                        <div class="stat-value" id="studentAccuracy">0%</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Difficulty</div>
+                        <div class="stat-value" id="studentDifficulty">Easy</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <h3>Overall Progress</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                    <div class="progress-text" id="progressText">0%</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="subjects-section">
+            <h2 class="section-title">Choose Your Subject</h2>
+
+            <div class="subject-category">
+                <h3 class="category-title">STEM</h3>
+                <div class="subjects-grid">
+                    <div class="subject-card" data-subject="mathematics">
+                        <div class="subject-icon">🔢</div>
+                        <h4>Mathematics</h4>
+                        <p>Algebra, Geometry, Calculus</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                    <div class="subject-card" data-subject="science">
+                        <div class="subject-icon">🔬</div>
+                        <h4>Science</h4>
+                        <p>Physics, Chemistry, Biology</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subject-category">
+                <h3 class="category-title">Programming</h3>
+                <div class="subjects-grid">
+                    <div class="subject-card" data-subject="python">
+                        <div class="subject-icon">🐍</div>
+                        <h4>Python</h4>
+                        <p>Basics, Data Structures, OOP</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                    <div class="subject-card" data-subject="sql">
+                        <div class="subject-icon">🗄️</div>
+                        <h4>SQL</h4>
+                        <p>Queries, Joins, Optimization</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                    <div class="subject-card" data-subject="html">
+                        <div class="subject-icon">🌐</div>
+                        <h4>HTML</h4>
+                        <p>Structure, Semantics, Forms</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                    <div class="subject-card" data-subject="css">
+                        <div class="subject-icon">🎨</div>
+                        <h4>CSS</h4>
+                        <p>Styling, Layout, Animations</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                    <div class="subject-card" data-subject="javascript">
+                        <div class="subject-icon">⚡</div>
+                        <h4>JavaScript</h4>
+                        <p>ES6+, DOM, Async/Await</p>
+                        <button class="btn btn-subject">Start Learning</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="utils.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
